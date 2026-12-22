@@ -10,6 +10,13 @@
 !.yarn/releases
 !.yarn/versions
 
+# sqlite
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-journal
+
 # testing
 /coverage
 
